@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Environment files
+.env
+.env.local
+.venv/
+venv/
+env/
+
+# Data and storage directories
+data/conversations/
+data/chroma_db/
+processed_chunks.json
+data/processed_chunks.json
+
+# Temporary files
+tmp/
+temp/
+temp.json
+temp.py
+temp.csv
+test.py
+
+# IDE and OS files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+test.ipynb
+*.ipynb
+
+# Python testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+logs/
+
+# Package files
+dist/
+build/
+*.egg-info/
+
+echo "venv_dsm/" >> .gitignore
+echo "__pycache__/" >> .gitignore
+echo "*.pyc" >> .gitignore
+echo "venv_dsm/" >> .gitignore
