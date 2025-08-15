@@ -1,0 +1,24 @@
+{
+  "created_at": "2025-06-09T19:51:06.211628",
+  "messages": [
+    {
+      "timestamp": "2025-06-09T19:51:06.211628",
+      "user_query": "What are the criteria for PTSD?",
+      "ai_response": "The criteria for PTSD include exposure to a traumatic event, presence of one or more of the following intrusion symptoms, avoidance symptoms, presence of two or more of the following negative alterations in cognition and mood, presence of two or more of the following alterations in arousal and reactivity, duration of symptoms lasting more than 1 month, and presence of symptoms that cause significant distress or impairment in social, occupational, or other important areas of functioning.",
+      "query_type": "general",
+      "metadata": {
+        "is_followup": false,
+        "is_personal": false,
+        "classification_confidence": 1.0,
+        "source_count": 0,
+        "response_length": 76,
+        "has_professional_guidance": false,
+        "processing_timestamp": "2025-06-09T19:51:06.211628"
+      }
+    }
+  ],
+  "query_types": [
+    "general"
+  ],
+  "message_count": 1
+}

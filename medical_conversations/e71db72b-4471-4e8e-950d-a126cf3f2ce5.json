@@ -1,0 +1,55 @@
+{
+  "created_at": "2025-06-09T21:08:52.680414",
+  "messages": [
+    {
+      "timestamp": "2025-06-09T21:08:52.680414",
+      "user_query": "How do I differentiate between Acute Stress Disorder and PTSD in a patient who experienced trauma 2 weeks ago?",
+      "ai_response": "According to the DSM-5-TR, Acute Stress Disorder (ASD) is characterized by the development of dissociative symptoms, such as feeling numb or detached, within 3 days of experiencing or witnessing a traumatic event. These symptoms must last for at least 3 days but no more than 1 month. In contrast, Posttraumatic Stress Disorder (PTSD) is characterized by the development of symptoms such as intrusive memories, avoidance of trauma-related stimuli, and hypervigilance, which must last for at least 1 month after the traumatic event.\n\nGiven that the patient experienced trauma 2 weeks ago, it is essential to assess the duration and severity of their symptoms to determine whether they meet the criteria for ASD or PTSD. The DSM-5-TR notes that symptoms of ASD can persist for up to 1 month, but if they persist beyond this timeframe, a diagnosis of PTSD may be more appropriate.",
+      "query_type": "trauma_experience",
+      "metadata": {
+        "is_followup": false,
+        "is_personal": true,
+        "classification_confidence": 0.9,
+        "source_count": 0,
+        "response_length": 143,
+        "has_professional_guidance": true,
+        "processing_timestamp": "2025-06-09T21:08:52.680414"
+      }
+    },
+    {
+      "timestamp": "2025-06-09T21:10:42.233642",
+      "user_query": "i have been purging for six days since my grandma died, could this be prolonged grief disorder?",
+      "ai_response": "According to the DSM-5-TR, Prolonged Grief Disorder is characterized by the presence of at least five of the following symptoms, which last longer than 6 months after the loss: (1) intense sorrow or emotional pain; (2) preoccupation with the deceased; (3) difficulty accepting the loss; (4) difficulty returning to pre-loss level of functioning; (5) feeling numb or disconnected from others; (6) feeling irritable or angry; (7) difficulty experiencing positive emotions; (8) feeling a sense of guilt or regret; (9) feeling a sense of yearning or longing; and (10) feeling a sense of hopelessness about the future. Additionally, the DSM-5-TR notes that behaviors such as self-destructive or maladaptive behaviors (e.g., substance use, self-injury, or purging) may be indicative of complicated grief.",
+      "query_type": "trauma_experience",
+      "metadata": {
+        "is_followup": false,
+        "is_personal": true,
+        "classification_confidence": 0.9,
+        "source_count": 0,
+        "response_length": 120,
+        "has_professional_guidance": true,
+        "processing_timestamp": "2025-06-09T21:10:42.232641"
+      }
+    },
+    {
+      "timestamp": "2025-06-09T21:12:01.563629",
+      "user_query": "What other mental health conditions commonly co-occur with Posttraumatic Stress Disorder?",
+      "ai_response": "Co-occurring mental health conditions commonly associated with Posttraumatic Stress Disorder (PTSD) include:\n\n1. **Major Depressive Disorder (MDD):** Individuals with PTSD are at a higher risk of developing depressive symptoms, which can manifest as anhedonia, dysphoric mood states, or negative cognitions.\n2. **Substance Use Disorders (SUDs):** The use of substances as a coping mechanism for PTSD symptoms is a common phenomenon, leading to the development of SUDs.\n3. **Anxiety Disorders:** Conditions like generalized anxiety disorder, panic disorder, and social anxiety disorder often co-occur with PTSD, as individuals may experience increased anxiety and fear-based reexperiencing symptoms.\n4. **Dissociative Disorders:** Dissociative symptoms, such as depersonalization or derealization, can be a prominent feature in some individuals with PTSD.\n5. **Bipolar Disorder:** The intense emotional dysregulation and mood swings associated with PTSD can sometimes be misattributed to bipolar disorder.\n6. **Personality Disorders:** Certain personality disorders, such as borderline personality disorder, may co-occur with PTSD due to shared underlying factors like trauma, emotional dysregulation, and difficulties with interpersonal relationships.\n\nIt is essential to note that these co-occurring conditions often require a comprehensive treatment approach, addressing both the PTSD symptoms and the co-occurring conditions. A professional consultation with a mental health expert is recommended to develop an effective treatment plan.",
+      "query_type": "general",
+      "metadata": {
+        "is_followup": false,
+        "is_personal": false,
+        "classification_confidence": 0.8,
+        "source_count": 5,
+        "response_length": 203,
+        "has_professional_guidance": false,
+        "processing_timestamp": "2025-06-09T21:12:01.563629"
+      }
+    }
+  ],
+  "query_types": [
+    "trauma_experience",
+    "general"
+  ],
+  "message_count": 3
+}

@@ -1,0 +1,24 @@
+{
+  "created_at": "2025-06-09T20:42:26.068568",
+  "messages": [
+    {
+      "timestamp": "2025-06-09T20:42:26.068568",
+      "user_query": "What are the criteria for PTSD?",
+      "ai_response": "The essential feature of posttraumatic stress disorder (PTSD) is the development of characteristic symptoms following exposure to one or more traumatic events. The diagnostic criteria for PTSD include four symptom clusters: reexperiencing, avoidance, negative alterations in cognition and mood, and alterations in arousal and reactivity. These criteria are as follows:\n\n- Reexperiencing symptoms: The individual experiences symptoms that remind them of the traumatic event, such as flashbacks, nightmares, or intrusive memories.\n- Avoidance symptoms: The individual avoids people, places, or activities that remind them of the traumatic event.\n- Negative alterations in cognition and mood: The individual experiences negative thoughts and feelings, such as guilt, shame, or hopelessness.\n- Alterations in arousal and reactivity: The individual experiences changes in their emotional and behavioral responses, such as irritability, anger, or reckless behavior.\n\nIt's essential to note that the specific criteria for PTSD may vary depending on the individual's age and the severity of their symptoms. A comprehensive diagnosis of PTSD should be made by a qualified mental health professional.",
+      "query_type": "general",
+      "metadata": {
+        "is_followup": false,
+        "is_personal": false,
+        "classification_confidence": 1.0,
+        "source_count": 5,
+        "response_length": 168,
+        "has_professional_guidance": false,
+        "processing_timestamp": "2025-06-09T20:42:26.068568"
+      }
+    }
+  ],
+  "query_types": [
+    "general"
+  ],
+  "message_count": 1
+}

@@ -1,0 +1,55 @@
+{
+  "created_at": "2025-06-09T20:51:35.624192",
+  "messages": [
+    {
+      "timestamp": "2025-06-09T20:51:35.624192",
+      "user_query": "How do I differentiate between Acute Stress Disorder and PTSD in a patient who experienced trauma 2 weeks ago?",
+      "ai_response": "According to the DSM-5-TR, Acute Stress Disorder (ASD) is characterized by the development of dissociative symptoms, such as feeling numb or detached, within 3 days of experiencing or witnessing a traumatic event. These symptoms must last for at least 3 days but no more than 1 month. In contrast, Posttraumatic Stress Disorder (PTSD) is characterized by the development of symptoms such as intrusive memories, avoidance of trauma-related stimuli, and hypervigilance, which must last for at least 1 month after the traumatic event.\n\nGiven that the patient experienced trauma 2 weeks ago, it is essential to assess the duration and severity of their symptoms to determine whether they meet the criteria for ASD or PTSD. The DSM-5-TR notes that symptoms of ASD can persist for up to 1 month, but if they persist beyond this timeframe, a diagnosis of PTSD may be more appropriate.",
+      "query_type": "trauma_experience",
+      "metadata": {
+        "is_followup": false,
+        "is_personal": true,
+        "classification_confidence": 0.9,
+        "source_count": 0,
+        "response_length": 143,
+        "has_professional_guidance": true,
+        "processing_timestamp": "2025-06-09T20:51:35.624192"
+      }
+    },
+    {
+      "timestamp": "2025-06-09T20:58:28.776960",
+      "user_query": "could you be more specific",
+      "ai_response": "According to the DSM-5-TR, dissociative symptoms in Acute Stress Disorder (ASD) typically develop within 3 days of experiencing or witnessing a traumatic event. These symptoms can include feeling numb or detached, and may be accompanied by other dissociative symptoms such as depersonalization, derealization, or dissociative amnesia. The DSM-5-TR notes that the onset of dissociative symptoms can vary, but generally occurs within this 3-day timeframe.",
+      "query_type": "trauma_experience",
+      "metadata": {
+        "is_followup": true,
+        "is_personal": false,
+        "classification_confidence": 0.9,
+        "source_count": 0,
+        "response_length": 64,
+        "has_professional_guidance": true,
+        "processing_timestamp": "2025-06-09T20:58:28.776960"
+      }
+    },
+    {
+      "timestamp": "2025-06-09T20:59:34.588224",
+      "user_query": "What are the specific diagnostic criteria for PTSD in adults?",
+      "ai_response": "According to the DSM-5-TR, the diagnostic criteria for PTSD in adults include exposure to one or more traumatic events, followed by the development of characteristic symptoms. The symptoms are categorized into four clusters:\n\n1. **Intrusion symptoms**: These include recurrent, involuntary memories, dreams, or flashbacks of the traumatic event, as well as intense or prolonged distress after exposure to reminders of the event.\n2. **Avoidance symptoms**: These include efforts to avoid thoughts, feelings, or conversations associated with the traumatic event, as well as avoidance of activities, places, or people that remind the individual of the event.\n3. **Negative alterations in cognitions and mood**: These include persistent and distorted cognitions about the self, others, or the world, as well as persistent negative emotional state, such as fear, horror, anger, guilt, or shame.\n4. **Altered reactivity and arousal**: These include persistent and exaggerated startle response, sleep disturbance, irritability, or outbursts of anger, as well as difficulty concentrating.\n\nAdditionally, the symptoms must be present for at least 1 month, and the individual must experience significant distress or impairment in social, occupational, or other areas of functioning.\n\nIt is essential to note that a professional diagnosis should only be made by a qualified healthcare professional, and this information is provided for educational purposes only.",
+      "query_type": "general",
+      "metadata": {
+        "is_followup": true,
+        "is_personal": false,
+        "classification_confidence": 0.8,
+        "source_count": 5,
+        "response_length": 209,
+        "has_professional_guidance": false,
+        "processing_timestamp": "2025-06-09T20:59:34.588224"
+      }
+    }
+  ],
+  "query_types": [
+    "trauma_experience",
+    "general"
+  ],
+  "message_count": 3
+}

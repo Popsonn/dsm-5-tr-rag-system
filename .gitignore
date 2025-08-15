@@ -54,7 +54,4 @@ dist/
 build/
 *.egg-info/
 
-echo "venv_dsm/" >> .gitignore
-echo "__pycache__/" >> .gitignore
-echo "*.pyc" >> .gitignore
-echo "venv_dsm/" >> .gitignore
+venv_dsm/
